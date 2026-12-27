@@ -1,7 +1,7 @@
-import os
+from pathlib import Path
 
-TEXT = "Mayo thinly on sourdough outsides, sharp cheddar plus mozzarella and a whisper of mustard inside, griddle low 3 minutes a side under a lid, rest 1 minute, cut on the diagonal for the pull."
+LINE = "Mayo thinly on sourdough outsides, sharp cheddar plus mozzarella and a whisper of mustard inside, griddle low 3 minutes a side under a lid, rest 1 minute, cut on the diagonal for the pull."
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT.strip())
+out_dir = Path("/output")
+out_dir.mkdir(parents=True, exist_ok=True)
+(out_dir / "entry.txt").write_text(LINE.strip(), encoding="utf-8")
