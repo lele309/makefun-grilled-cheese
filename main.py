@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Spread mayo thinly on sourdough outsides, layer sharp cheddar with a little mozzarella and a smear of mustard, griddle low 3 minutes a side under a lid, rest 1 minute before cutting."
+TEXT = "Mayo thinly on sourdough outsides, sharp cheddar plus mozzarella and a whisper of mustard inside, griddle low 3 minutes a side under a lid, rest 1 minute, cut on the diagonal for the pull."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
